@@ -126,3 +126,4 @@ Utilizamos IA (Claude) como apoio no desenvolvimento. Todos os integrantes revis
 ## 7. Vídeo explicativo
 
 Link do vídeo: _(colar aqui o link do YouTube/Drive)_
+    
