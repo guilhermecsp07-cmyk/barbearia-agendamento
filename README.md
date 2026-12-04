@@ -18,6 +18,7 @@ Sistema em **Python**, executado **somente pelo terminal**, para organizar o dia
 - Praticar validação de dados e regras de negócio.
 - Trabalhar em equipe com GitHub (branches, commits e Pull Requests).
 
+**Link do vídeo se encontra no final do readme**
 ---
 
 ## 2. Funcionalidades
@@ -125,5 +126,5 @@ Utilizamos IA (Claude) como apoio no desenvolvimento. Todos os integrantes revis
 
 ## 7. Vídeo explicativo
 
-Link do vídeo: _(colar aqui o link do YouTube/Drive)_
+Link do vídeo: https://drive.google.com/file/d/1FRCHsQSlef7uMqXTjd_VXV3woQ7m5ZXZ/view?usp=sharing
     
